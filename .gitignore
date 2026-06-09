@@ -1,7 +1,12 @@
-__pycache__/
+_pycache__/
 .ipynb_checkpoints/
+
 data/
 *.csv
 *.zip
+
 .env/
 venv/
+
+anaconda_projects/
+*.db
